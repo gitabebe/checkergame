@@ -1,0 +1,13 @@
+{
+  "name": "dama-online",
+  "version": "1.1.0",
+  "description": "Multiplayer Russian Dama with flying kings and backward captures",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.4"
+  }
+}
